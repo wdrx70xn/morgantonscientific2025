@@ -11,3 +11,4 @@ project:
     - title: Download PDF
       id: typst-export
 extends: ./frontmatter/volume.yml
+# Trigger
